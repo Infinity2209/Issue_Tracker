@@ -1,0 +1,67 @@
+<div class="edit-issue-dialog">
+    <!-- Dialog Header -->
+    <div class="dialog-header">
+        <mat-icon class="header-icon">edit</mat-icon>
+        <h2 mat-dialog-title>Edit Issue</h2>
+    </div>
+
+    <form [formGroup]="issueForm" (ngSubmit)="onSubmit()" class="issue-form">
+        <mat-dialog-content class="dialog-content">
+            <!-- Title Field -->
+            <mat-form-field appearance="outline" class="full-width title-field">
+                <mat-label>Title</mat-label>
+                <input matInput formControlName="title" placeholder="Enter issue title" required>
+                <mat-error *ngIf="issueForm.get('title')?.invalid && issueForm.get('title')?.touched">
+                    {{ getErrorMessage('title') }}
+                </mat-error>
+            </mat-form-field>
+
+            <!-- Description Field -->
+            <mat-form-field appearance="outline" class="full-width description-field">
+                <mat-label>Description</mat-label>
+                <textarea matInput formControlName="description" placeholder="Enter issue description" rows="4"
+                    required></textarea>
+                <mat-error *ngIf="issueForm.get('description')?.invalid && issueForm.get('description')?.touched">
+                    {{ getErrorMessage('description') }}
+                </mat-error>
+            </mat-form-field>
+
+            <!-- Status and Priority Row -->
+            <div class="form-row">
+                <mat-form-field appearance="outline" class="half-width">
+                    <mat-label>Status</mat-label>
+                    <mat-select formControlName="status">
+                        <mat-option *ngFor="let status of statusOptions" [value]="status">
+                            {{ status | titlecase }}
+                        </mat-option>
+                    </mat-select>
+                </mat-form-field>
+
+                <mat-form-field appearance="outline" class="half-width">
+                    <mat-label>Priority</mat-label>
+                    <mat-select formControlName="priority">
+                        <mat-option *ngFor="let priority of priorityOptions" [value]="priority">
+                            {{ priority | titlecase }}
+                        </mat-option>
+                    </mat-select>
+                </mat-form-field>
+            </div>
+
+            <!-- Assignee Field -->
+            <mat-form-field appearance="outline" class="full-width assignee-field">
+                <mat-label>Assignee</mat-label>
+                <input matInput formControlName="assignee" placeholder="Enter assignee name">
+            </mat-form-field>
+        </mat-dialog-content>
+
+        <mat-dialog-actions align="end" class="dialog-actions">
+            <button mat-button type="button" (click)="onCancel()" [disabled]="isLoading" class="cancel-btn">
+                Cancel
+            </button>
+            <button mat-raised-button color="primary" type="submit" [disabled]="issueForm.invalid || isLoading" class="submit-btn">
+                <mat-icon *ngIf="isLoading" class="loading-icon">refresh</mat-icon>
+                {{ isLoading ? 'Updating...' : 'Update Issue' }}
+            </button>
+        </mat-dialog-actions>
+    </form>
+</div>

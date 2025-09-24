@@ -1,0 +1,462 @@
+[
+  {
+    "id": "010a2e0a-392e-486f-976e-a04c49f2d085",
+    "title": "Fix login authentication bug",
+    "description": "Users are unable to login with valid credentials. Need to investigate the authentication flow.",
+    "status": "open",
+    "priority": "high",
+    "assignee": "John Doe",
+    "createdAt": "2025-09-23T13:05:03.106075",
+    "updatedAt": "2025-09-23T13:05:03.106075"
+  },
+  {
+    "id": "f4f4fa7b-f6ff-41e1-9e54-b97292d2b7f9",
+    "title": "Implement dark mode toggle",
+    "description": "Add a dark mode toggle button in the header for better user experience.",
+    "status": "in_progress",
+    "priority": "medium",
+    "assignee": "Jane Smith",
+    "createdAt": "2025-09-23T13:05:03.106075",
+    "updatedAt": "2025-09-23T13:05:03.106075"
+  },
+  {
+    "id": "14f846d3-c295-44d4-8710-7731f8097c63",
+    "title": "Update user profile page",
+    "description": "Redesign the user profile page with new layout and additional fields.",
+    "status": "closed",
+    "priority": "low",
+    "assignee": "Bob Johnson",
+    "createdAt": "2025-09-23T13:05:03.106075",
+    "updatedAt": "2025-09-23T13:05:03.106075"
+  },
+  {
+    "id": "fb1b6165-9e48-4224-ba23-e064b471452e",
+    "title": "Optimize database queries",
+    "description": "Performance issues with slow database queries on the dashboard page.",
+    "status": "open",
+    "priority": "high",
+    "assignee": "Alice Brown",
+    "createdAt": "2025-09-23T13:05:03.106075",
+    "updatedAt": "2025-09-23T13:05:03.106075"
+  },
+  {
+    "id": "e9dc0115-6c54-46de-8165-f75267320a59",
+    "title": "Add export functionality",
+    "description": "Allow users to export their data in CSV and PDF formats.",
+    "status": "in_progress",
+    "priority": "medium",
+    "assignee": "Charlie Wilson",
+    "createdAt": "2025-09-23T13:05:03.106075",
+    "updatedAt": "2025-09-23T13:05:03.106075"
+  },
+  {
+    "id": "0d73c6b9-da7e-421b-b296-74c08d20a7b8",
+    "title": "Improve search performance",
+    "description": "SSL certificate configuration issues are causing security warnings.",
+    "status": "open",
+    "priority": "high",
+    "assignee": "Alice Brown",
+    "createdAt": "2025-09-14T17:59:30.826165",
+    "updatedAt": "2025-09-21T17:59:30.826165"
+  },
+  {
+    "id": "6d051ad2-7a27-4a9d-b4dd-1af39174d6db",
+    "title": "Fix accessibility issues",
+    "description": "Add proper loading states and spinners for better UX.",
+    "status": "closed",
+    "priority": "low",
+    "assignee": "Diana Davis",
+    "createdAt": "2025-08-29T17:59:30.826165",
+    "updatedAt": "2025-08-30T17:59:30.826165"
+  },
+  {
+    "id": "9b5ef3de-69fb-4cbc-9c3c-97c68915d7c8",
+    "title": "Improve database indexing",
+    "description": "The application has compatibility issues with certain browsers.",
+    "status": "closed",
+    "priority": "high",
+    "assignee": "Kate Miller",
+    "createdAt": "2025-09-15T17:59:30.826165",
+    "updatedAt": "2025-09-16T17:59:30.826165"
+  },
+  {
+    "id": "25b63e31-5c10-455f-a64e-b4852130ccec",
+    "title": "Improve security measures",
+    "description": "The application does not display correctly on mobile devices. Need to fix CSS and layout issues.",
+    "status": "in_progress",
+    "priority": "high",
+    "assignee": "Mia Olson",
+    "createdAt": "2025-09-06T17:59:30.826165",
+    "updatedAt": "2025-09-13T17:59:30.826165"
+  },
+  {
+    "id": "b7e3a3fc-5134-4bfc-baba-2741ee7d355e",
+    "title": "Improve search performance",
+    "description": "Images are loading slowly, causing poor user experience. Need optimization.",
+    "status": "in_progress",
+    "priority": "low",
+    "assignee": "John Doe",
+    "createdAt": "2025-08-28T17:59:30.826165",
+    "updatedAt": "2025-08-29T17:59:30.826165"
+  },
+  {
+    "id": "121d2e37-7bb1-4483-92b6-4882c7f17817",
+    "title": "Fix timezone handling issues",
+    "description": "Add versioning to API endpoints for backward compatibility.",
+    "status": "closed",
+    "priority": "low",
+    "assignee": "John Doe",
+    "createdAt": "2025-09-17T17:59:30.826165",
+    "updatedAt": "2025-09-26T17:59:30.826165"
+  },
+  {
+    "id": "01592230-37c5-4e64-926b-aed65620df6c",
+    "title": "Fix mobile navigation bugs",
+    "description": "Write comprehensive unit tests for all critical components and services.",
+    "status": "open",
+    "priority": "high",
+    "assignee": "Leo Nelson",
+    "createdAt": "2025-09-24T17:59:30.826165",
+    "updatedAt": "2025-09-30T17:59:30.826165"
+  },
+  {
+    "id": "3646bdd9-09ec-4f9b-b30a-6b000a1d091b",
+    "title": "Improve error handling in API endpoints",
+    "description": "Update all documentation to reflect the latest changes and new features.",
+    "status": "closed",
+    "priority": "high",
+    "assignee": "Grace Harris",
+    "createdAt": "2025-08-27T17:59:30.826165",
+    "updatedAt": "2025-09-02T17:59:30.826165"
+  },
+  {
+    "id": "2a7a2e79-77b4-4e8f-a24b-5b782fb2b44a",
+    "title": "Improve error handling in API endpoints",
+    "description": "Add logging for all important actions and changes in the system.",
+    "status": "open",
+    "priority": "high",
+    "assignee": "Ryan Taylor",
+    "createdAt": "2025-08-30T17:59:30.826165",
+    "updatedAt": "2025-09-05T17:59:30.826165"
+  },
+  {
+    "id": "65e484ba-f54c-4f48-99f7-fc7f5adf10f4",
+    "title": "Fix accessibility issues",
+    "description": "Mobile navigation has bugs and usability issues.",
+    "status": "closed",
+    "priority": "high",
+    "assignee": "John Doe",
+    "createdAt": "2025-09-08T17:59:30.826165",
+    "updatedAt": "2025-09-09T17:59:30.826165"
+  },
+  {
+    "id": "b382de97-5194-49e8-a126-788a16d47f1b",
+    "title": "Implement caching mechanism",
+    "description": "Background processes are consuming too much memory. Need to optimize resource usage.",
+    "status": "in_progress",
+    "priority": "medium",
+    "assignee": "Bob Johnson",
+    "createdAt": "2025-08-27T17:59:30.826165",
+    "updatedAt": "2025-08-28T17:59:30.826165"
+  },
+  {
+    "id": "ca0e6aec-47b6-4040-a4ab-a84bd343a32d",
+    "title": "Implement dark mode for mobile",
+    "description": "Images are loading slowly, causing poor user experience. Need optimization.",
+    "status": "open",
+    "priority": "low",
+    "assignee": "Alice Brown",
+    "createdAt": "2025-09-08T17:59:30.826165",
+    "updatedAt": "2025-09-10T17:59:30.826165"
+  },
+  {
+    "id": "dc5023aa-313e-49b2-8543-9dbce776dc76",
+    "title": "Add export to Excel feature",
+    "description": "The application has compatibility issues with certain browsers.",
+    "status": "open",
+    "priority": "medium",
+    "assignee": "Quinn Stevens",
+    "createdAt": "2025-08-26T17:59:30.826165",
+    "updatedAt": "2025-09-03T17:59:30.826165"
+  },
+  {
+    "id": "dcf6fc36-71de-49f6-a084-4c1f4b9ca3e6",
+    "title": "Add file upload functionality",
+    "description": "Add support for multiple languages to make the app accessible globally.",
+    "status": "open",
+    "priority": "medium",
+    "assignee": "Kate Miller",
+    "createdAt": "2025-08-28T17:59:30.826165",
+    "updatedAt": "2025-09-05T17:59:30.826165"
+  },
+  {
+    "id": "d2de59ad-0d7d-4935-95a4-7930097b1f57",
+    "title": "Fix email notification bugs",
+    "description": "Add logging for all important actions and changes in the system.",
+    "status": "closed",
+    "priority": "low",
+    "assignee": "Quinn Stevens",
+    "createdAt": "2025-09-10T17:59:30.826165",
+    "updatedAt": "2025-09-20T17:59:30.826165"
+  },
+  {
+    "id": "66a2d9fa-f97d-4849-8489-52293e3ea22e",
+    "title": "Fix memory leak in background processes",
+    "description": "Add a search bar to filter issues by title, status, assignee, or priority.",
+    "status": "in_progress",
+    "priority": "medium",
+    "assignee": "Charlie Wilson",
+    "createdAt": "2025-08-29T17:59:30.826165",
+    "updatedAt": "2025-09-08T17:59:30.826165"
+  },
+  {
+    "id": "6604a668-5cf9-41c1-8280-a15da7224a21",
+    "title": "Improve loading states",
+    "description": "Error messages are not user-friendly and need improvement.",
+    "status": "open",
+    "priority": "medium",
+    "assignee": "Eve Foster",
+    "createdAt": "2025-09-18T17:59:30.826165",
+    "updatedAt": "2025-09-22T17:59:30.826165"
+  },
+  {
+    "id": "db9a6405-6746-48c9-b36d-d946bdcf5c16",
+    "title": "Add unit tests for critical components",
+    "description": "Several accessibility features are missing or not working properly.",
+    "status": "closed",
+    "priority": "medium",
+    "assignee": "Jane Smith",
+    "createdAt": "2025-09-24T17:59:30.826165",
+    "updatedAt": "2025-09-29T17:59:30.826165"
+  },
+  {
+    "id": "c703914a-7ef9-43a8-9b95-0d83cd08ef7f",
+    "title": "Fix SSL certificate issues",
+    "description": "Database queries are slow due to missing or incorrect indexes.",
+    "status": "closed",
+    "priority": "low",
+    "assignee": "Paul Roberts",
+    "createdAt": "2025-08-25T17:59:30.826165",
+    "updatedAt": "2025-08-29T17:59:30.826165"
+  },
+  {
+    "id": "0db2d7bb-db3e-4a1a-b050-d07bae880ad2",
+    "title": "Fix accessibility issues",
+    "description": "Implement automatic backup system for data protection.",
+    "status": "in_progress",
+    "priority": "low",
+    "assignee": "Mia Olson",
+    "createdAt": "2025-09-11T17:59:30.826165",
+    "updatedAt": "2025-09-13T17:59:30.826165"
+  },
+  {
+    "id": "0f6ef6d2-b627-4da7-b6cf-e1aa50a4a9d7",
+    "title": "Add user role management",
+    "description": "Allow users to upload files and attachments to issues.",
+    "status": "closed",
+    "priority": "medium",
+    "assignee": "Jack Lewis",
+    "createdAt": "2025-09-19T17:59:30.826165",
+    "updatedAt": "2025-09-29T17:59:30.826165"
+  },
+  {
+    "id": "ff415e47-eee2-4434-9faf-165643520138",
+    "title": "Add user role management",
+    "description": "Search functionality is slow and needs performance improvements.",
+    "status": "closed",
+    "priority": "high",
+    "assignee": "Paul Roberts",
+    "createdAt": "2025-09-04T17:59:30.826165",
+    "updatedAt": "2025-09-09T17:59:30.826165"
+  },
+  {
+    "id": "a8ff4f66-ecb3-4cc7-88d2-6979cb02d486",
+    "title": "Add export to Excel feature",
+    "description": "Implement real-time updates using WebSockets for better user experience.",
+    "status": "in_progress",
+    "priority": "low",
+    "assignee": "Paul Roberts",
+    "createdAt": "2025-09-20T17:59:30.826165",
+    "updatedAt": "2025-09-23T17:59:30.826165"
+  },
+  {
+    "id": "d30f15ae-d630-47f0-8ac5-23ddc54b8e2b",
+    "title": "Improve error messages",
+    "description": "Form validation is showing incorrect error messages.",
+    "status": "closed",
+    "priority": "high",
+    "assignee": "Olivia Quinn",
+    "createdAt": "2025-09-24T17:59:30.826165",
+    "updatedAt": "2025-09-28T17:59:30.826165"
+  },
+  {
+    "id": "4dc1cf10-7472-4c46-bac3-c2fdbfbdeb26",
+    "title": "Fix accessibility issues",
+    "description": "Form validation is showing incorrect error messages.",
+    "status": "open",
+    "priority": "medium",
+    "assignee": "Noah Parker",
+    "createdAt": "2025-09-09T17:59:30.826165",
+    "updatedAt": "2025-09-15T17:59:30.826165"
+  },
+  {
+    "id": "c8b94850-65ee-41b7-9eeb-967f395f16ff",
+    "title": "Add multi-language support",
+    "description": "API endpoints need better error handling and appropriate HTTP status codes.",
+    "status": "in_progress",
+    "priority": "low",
+    "assignee": "Mia Olson",
+    "createdAt": "2025-09-01T17:59:30.826165",
+    "updatedAt": "2025-09-03T17:59:30.826165"
+  },
+  {
+    "id": "debe90fd-6dd6-42a5-81f0-0bc09ada07bf",
+    "title": "Fix pagination issues",
+    "description": "Implement auto-save functionality to prevent data loss. {modified}",
+    "status": "in_progress",
+    "priority": "high",
+    "assignee": "Bob Johnson",
+    "createdAt": "2025-09-24T17:59:30.826165",
+    "updatedAt": "2025-09-24T14:49:39.981193"
+  },
+  {
+    "id": "ffc7df16-1939-4854-ade3-ed0494b205ab",
+    "title": "Fix email notification bugs",
+    "description": "Search functionality is slow and needs performance improvements.",
+    "status": "closed",
+    "priority": "medium",
+    "assignee": "Grace Harris",
+    "createdAt": "2025-09-10T17:59:30.826165",
+    "updatedAt": "2025-09-19T17:59:30.826165"
+  },
+  {
+    "id": "a9e5e256-689c-4543-ac5b-e6559f5ba900",
+    "title": "Implement user notification system",
+    "description": "The application does not display correctly on mobile devices. Need to fix CSS and layout issues.",
+    "status": "closed",
+    "priority": "high",
+    "assignee": "Quinn Stevens",
+    "createdAt": "2025-09-04T17:59:30.826165",
+    "updatedAt": "2025-09-12T17:59:30.826165"
+  },
+  {
+    "id": "99c2d2df-1224-4834-b1c1-a1c260e176e9",
+    "title": "Improve loading states",
+    "description": "API rate limiting is not working as expected, causing issues.",
+    "status": "in_progress",
+    "priority": "medium",
+    "assignee": "John Doe",
+    "createdAt": "2025-08-27T17:59:30.826165",
+    "updatedAt": "2025-09-01T17:59:30.826165"
+  },
+  {
+    "id": "f3945f5a-7b7b-469b-8812-258db5fae4ef",
+    "title": "Add audit logging",
+    "description": "Database queries are slow due to missing or incorrect indexes.",
+    "status": "open",
+    "priority": "medium",
+    "assignee": "Charlie Wilson",
+    "createdAt": "2025-09-22T17:59:30.826165",
+    "updatedAt": "2025-09-30T17:59:30.826165"
+  },
+  {
+    "id": "41fe1eb4-09d0-426c-bfa2-0ae2e7370876",
+    "title": "Implement real-time updates",
+    "description": "SSL certificate configuration issues are causing security warnings.",
+    "status": "closed",
+    "priority": "medium",
+    "assignee": "Grace Harris",
+    "createdAt": "2025-09-04T17:59:30.826165",
+    "updatedAt": "2025-09-08T17:59:30.826165"
+  },
+  {
+    "id": "a8277b4c-ed26-4221-8bf7-4626e27ed7fa",
+    "title": "Implement caching mechanism",
+    "description": "The application has compatibility issues with certain browsers.",
+    "status": "in_progress",
+    "priority": "low",
+    "assignee": "John Doe",
+    "createdAt": "2025-08-31T17:59:30.826165",
+    "updatedAt": "2025-09-05T17:59:30.826165"
+  },
+  {
+    "id": "f2069277-d90a-4311-b5b2-26ca56636e79",
+    "title": "Fix timezone handling issues",
+    "description": "Pagination is not working correctly on large datasets.",
+    "status": "in_progress",
+    "priority": "high",
+    "assignee": "Charlie Wilson",
+    "createdAt": "2025-09-08T17:59:30.826165",
+    "updatedAt": "2025-09-10T17:59:30.826165"
+  },
+  {
+    "id": "1d1861de-adc4-4da2-9810-83cc239149c5",
+    "title": "Add user role management",
+    "description": "Review and improve security measures across the application.",
+    "status": "closed",
+    "priority": "high",
+    "assignee": "Jane Smith",
+    "createdAt": "2025-09-02T17:59:30.826165",
+    "updatedAt": "2025-09-10T17:59:30.826165"
+  },
+  {
+    "id": "0be9ff5c-169b-4a1d-8c4f-0bbab8c9a5cb",
+    "title": "Fix mobile navigation bugs",
+    "description": "Dark mode implementation is incomplete on mobile devices.",
+    "status": "closed",
+    "priority": "low",
+    "assignee": "Ivy King",
+    "createdAt": "2025-09-22T17:59:30.826165",
+    "updatedAt": "2025-09-29T17:59:30.826165"
+  },
+  {
+    "id": "27ebd00e-fec2-4bf0-9928-65d82e34f347",
+    "title": "Add export to Excel feature",
+    "description": "Search functionality is slow and needs performance improvements.",
+    "status": "closed",
+    "priority": "high",
+    "assignee": "John Doe",
+    "createdAt": "2025-09-13T17:59:30.826165",
+    "updatedAt": "2025-09-15T17:59:30.826165"
+  },
+  {
+    "id": "2972815b-37df-4eca-a20c-ea7421962cd3",
+    "title": "Fix accessibility issues",
+    "description": "Several accessibility features are missing or not working properly.",
+    "status": "closed",
+    "priority": "high",
+    "assignee": "Kate Miller",
+    "createdAt": "2025-09-21T17:59:30.826165",
+    "updatedAt": "2025-09-26T17:59:30.826165"
+  },
+  {
+    "id": "0a131794-2b65-4f67-ab4c-467721543afc",
+    "title": "Improve error messages",
+    "description": "Pagination is not working correctly on large datasets.",
+    "status": "open",
+    "priority": "low",
+    "assignee": "Noah Parker",
+    "createdAt": "2025-09-21T17:59:30.826165",
+    "updatedAt": "2025-09-29T17:59:30.826165"
+  },
+  {
+    "id": "0a98dd83-e5d5-4318-ac04-939db16b3bc9",
+    "title": "Add API versioning",
+    "description": "Implement automatic backup system for data protection.",
+    "status": "open",
+    "priority": "low",
+    "assignee": "Alice Brown",
+    "createdAt": "2025-09-18T17:59:30.826165",
+    "updatedAt": "2025-09-19T17:59:30.826165"
+  },
+  {
+    "id": "d9820ec7-9e83-48ac-a824-fa35253d4181",
+    "title": "jkbfwdskjf",
+    "description": "jkashbif asefuwe rhfsuoekf",
+    "status": "in_progress",
+    "priority": "high",
+    "assignee": "hitu",
+    "createdAt": "2025-09-24T14:17:24.318653",
+    "updatedAt": "2025-09-24T14:17:24.318653"
+  }
+]
